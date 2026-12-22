@@ -236,3 +236,10 @@ GitHub: [Paviiiaa](https://github.com/Paviiiaa)
 | Monitorización | [Recursos y disponibilidad](monitoring/README.md) |
 | Troubleshooting | [Incidencias reales](troubleshooting/README.md) |
 | Capturas | [Evidencias visuales](screenshots/README.md) |
+
+
+## Vista del servidor
+
+![Panel principal del ASUS Homelab](screenshots/01-homepage-overview.png)
+
+[Ver galeria completa de capturas](screenshots/README.md)
