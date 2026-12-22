@@ -221,3 +221,18 @@ GitHub: [Paviiiaa](https://github.com/Paviiiaa)
 <p align="center">
   <b>Always learning. Always building.</b>
 </p>
+
+
+## Documentación técnica
+
+| Área | Documentación |
+| --- | --- |
+| Arquitectura | [Hardware y arquitectura](architecture/README.md) |
+| Docker | [Infraestructura de contenedores](docker/README.md) |
+| Redes | [VPN, DNS y conectividad](networking/README.md) |
+| Seguridad | [Medidas de protección](security/README.md) |
+| Automatización | [Scripts y systemd](scripts/README.md) |
+| Backups | [Copias de seguridad](backups/README.md) |
+| Monitorización | [Recursos y disponibilidad](monitoring/README.md) |
+| Troubleshooting | [Incidencias reales](troubleshooting/README.md) |
+| Capturas | [Evidencias visuales](screenshots/README.md) |
